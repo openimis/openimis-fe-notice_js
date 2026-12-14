@@ -1,6 +1,6 @@
 // Pagination.js
 import React from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 import { Button, Typography, Box } from "@mui/material";
 import { ChevronLeft, ChevronRight } from "@mui/icons-material";
 

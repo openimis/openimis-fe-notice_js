@@ -1,6 +1,6 @@
 // src/components/TextColorControl.js
 import React, { Component } from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 import { TextField, Typography, Box, IconButton, Tooltip } from "@mui/material";
 
 const styles = (theme) => ({
@@ -53,14 +53,14 @@ class TextColorControl extends Component {
 
     return (
       <div className={classes.colorPickerContainer}>
-        <Box display="flex" alignItems="center" gap={0.5}>
+        <Box sx={{ display: "flex", alignItems: "center", gap: 0.5 }}>
           <TextField
             type="color"
             value={textColor}
             onChange={onTextColorChange}
             className={classes.colorPicker}
             variant="outlined"
-            InputProps={{ style: { padding: 0 } }}
+            slotProps={{ input: { style: { padding: 0 } } }}
           />
           <Box className={classes.presets}>
             {PRESET_COLORS.map((color) => (

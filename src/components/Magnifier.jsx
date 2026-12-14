@@ -1,6 +1,6 @@
 // src/components/Magnifier.js
 import React, { Component } from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 
 const styles = (theme) => ({
   magnifier: {

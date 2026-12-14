@@ -1,7 +1,6 @@
 import React, { Component } from "react";
-import { injectIntl } from "react-intl"; // Direct import from react-intl
-import { withTheme, withStyles } from "@mui/styles";
-import { withModulesManager, formatMessage } from "@openimis/fe-core";
+import { withTheme, withStyles } from "../utils/styles";
+import { withModulesManager, formatMessage, injectIntl } from "@openimis/fe-core";
 import {
   Dialog,
   DialogTitle,

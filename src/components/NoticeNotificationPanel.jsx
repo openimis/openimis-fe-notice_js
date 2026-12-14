@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { withTheme, withStyles } from "@mui/styles";
+import { withTheme, withStyles } from "../utils/styles";
 import { Paper, Grid, Typography, FormControlLabel, Checkbox } from "@mui/material";
 import {
     formatMessage,
@@ -60,7 +60,7 @@ class NoticeNotificationPanel extends FormPanel {
 
         return (
             <Grid container>
-                <Grid item xs={12}>
+                <Grid size={12}>
                     <Paper className={classes.paper}>
                         <Grid container className={classes.paperHeader}>
                             <EmailIcon className={classes.headerIcon} />
@@ -70,7 +70,7 @@ class NoticeNotificationPanel extends FormPanel {
                         </Grid>
 
                         <Grid container spacing={2}>
-                            <Grid item xs={6} className={classes.item}>
+                            <Grid size={6} className={classes.item}>
                                 <FormControlLabel
                                     control={
                                         <Checkbox
@@ -88,7 +88,7 @@ class NoticeNotificationPanel extends FormPanel {
                                     }
                                 />
                             </Grid>
-                            <Grid item xs={6} className={classes.item}>
+                            <Grid size={6} className={classes.item}>
                                 <FormControlLabel
                                     control={
                                         <Checkbox

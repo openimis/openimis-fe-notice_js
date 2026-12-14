@@ -1,8 +1,7 @@
 import React, { Component } from "react";
-import { injectIntl } from "react-intl";
 import { connect } from "react-redux";
 import { ScreenShare, ListAlt } from "@mui/icons-material";
-import { formatMessage, MainMenuContribution, withModulesManager } from "@openimis/fe-core";
+import { formatMessage, MainMenuContribution, withModulesManager, injectIntl } from "@openimis/fe-core";
 import { RIGHT_NOTICE_SEARCH, RIGHT_NOTICE_ADD } from "../constants";
 const NOTICE_MAIN_MENU_CONTRIBUTION_KEY = "notice.MainMenu";
 

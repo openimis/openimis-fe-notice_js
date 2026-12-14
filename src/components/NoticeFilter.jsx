@@ -1,7 +1,6 @@
 import React, { Component } from "react";
 import _debounce from "lodash/debounce";
-import { withTheme, withStyles } from "@mui/styles";
-import { injectIntl } from 'react-intl';
+import { withTheme, withStyles } from "../utils/styles";
 import { Grid, FormControlLabel, Checkbox } from "@mui/material";
 import {
     withModulesManager,
@@ -12,6 +11,7 @@ import {
     PublishedComponent,
     formatMessage,
     GRID_RESPONSIVE_STANDARD,
+    injectIntl,
 } from "@openimis/fe-core";
 import { NOTICE_PRIORITY_LEVELS } from "../constants";
 

@@ -1,4 +1,3 @@
-import { withLegacyTheme } from "./utils/themeWrapper.jsx";
 import messages_en from "./translations/en.json";
 import reducer from "./reducer";
 import NoticesPage from "./pages/NoticesPage";
@@ -34,13 +33,13 @@ const DEFAULT_CONFIG = {
       icon: "ListAlt",
       text: "notice.mainMenu",
       rights: [RIGHT_NOTICE_SEARCH],
-      component: withLegacyTheme(NoticesPage)
+      component: NoticesPage
     },
     {
       path: ROUTE_NOTICE_EDIT + "/:notice_uuid?",
       id: "notice.notice",
       rights: [RIGHT_NOTICE_SEARCH],
-      component: withLegacyTheme(NoticePage)
+      component: NoticePage
     },
     {
       path: ROUTE_ALL_NOTICE_PAGE,
@@ -48,16 +47,16 @@ const DEFAULT_CONFIG = {
       icon: "ListAlt",
       text: "notice.mainMenu.published",
       rights: [RIGHT_NOTICE_SEARCH],
-      component: withLegacyTheme(AllNoticePage)
+      component: AllNoticePage
     }
   ],
   "refs": [
     { key: "notice.route.notices", ref: ROUTE_NOTICES },
     { key: "notice.route.noticeEdit", ref: ROUTE_NOTICE_EDIT },
     { key: "notice.route.allNotices", ref: ROUTE_ALL_NOTICE_PAGE },
-    { key: "notice.allNotices", ref: withLegacyTheme(AllNoticePage) },
-    { key: "notice.AttachmentDialog", ref: withLegacyTheme(NoticeAttachmentsDialog) },
-    { key: "notice.Carousel", ref: withLegacyTheme(Carousel) },
+    { key: "notice.allNotices", ref: AllNoticePage },
+    { key: "notice.AttachmentDialog", ref: NoticeAttachmentsDialog },
+    { key: "notice.Carousel", ref: Carousel },
   ],
 };
 

@@ -1,6 +1,6 @@
 // src/components/NoticeCalendar.js
 import React from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 import { Box, Typography } from "@mui/material";
 
 const styles = (theme) => ({

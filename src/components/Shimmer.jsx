@@ -1,7 +1,17 @@
 // Shimmer.js
 import React from "react";
-import { withStyles } from "@mui/styles";
+import { keyframes } from "@emotion/react";
+import { withStyles } from "../utils/styles";
 import { Box } from "@mui/material";
+
+const shimmer = keyframes({
+  "0%": {
+    backgroundPosition: "-468px 0",
+  },
+  "100%": {
+    backgroundPosition: "468px 0",
+  },
+});
 
 const styles = (theme) => ({
   page: {
@@ -16,7 +26,7 @@ const styles = (theme) => ({
     borderRadius: 4,
     marginBottom: theme.spacing(3),
     paddingLeft: theme.spacing(2),
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -47,7 +57,7 @@ const styles = (theme) => ({
     borderRadius: theme.spacing(1),
     marginRight: theme.spacing(2), // Match calendarBox margin
     flexShrink: 0, // Match calendarBox flexShrink
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -64,7 +74,7 @@ const styles = (theme) => ({
     height: 24, // Approximate height of subtitle1
     backgroundColor: theme.palette.grey[300],
     borderRadius: 4,
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -73,7 +83,7 @@ const styles = (theme) => ({
     height: 16, // Approximate height of body2
     backgroundColor: theme.palette.grey[300],
     borderRadius: 4,
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -89,7 +99,7 @@ const styles = (theme) => ({
     height: 16,
     backgroundColor: theme.palette.grey[300],
     borderRadius: 4,
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -98,7 +108,7 @@ const styles = (theme) => ({
     height: 16,
     backgroundColor: theme.palette.grey[300],
     borderRadius: 4,
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -107,7 +117,7 @@ const styles = (theme) => ({
     height: 24,
     backgroundColor: theme.palette.grey[300],
     borderRadius: 12,
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -122,7 +132,7 @@ const styles = (theme) => ({
     height: 20,
     backgroundColor: theme.palette.grey[300],
     borderRadius: 10,
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -131,7 +141,7 @@ const styles = (theme) => ({
     height: 36,
     backgroundColor: theme.palette.grey[300],
     borderRadius: "50%",
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -148,7 +158,7 @@ const styles = (theme) => ({
     height: 36,
     backgroundColor: theme.palette.grey[300],
     borderRadius: 4,
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -157,7 +167,7 @@ const styles = (theme) => ({
     height: 20,
     backgroundColor: theme.palette.grey[300],
     borderRadius: 4,
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
   },
@@ -167,17 +177,9 @@ const styles = (theme) => ({
     height: 56,
     backgroundColor: theme.palette.grey[300],
     borderRadius: "50%",
-    animation: "$shimmer 1.5s infinite linear",
+    animation: `${shimmer} 1.5s infinite linear`,
     background: `linear-gradient(to right, ${theme.palette.grey[300]} 8%, ${theme.palette.grey[200]} 18%, ${theme.palette.grey[300]} 33%)`,
     backgroundSize: "800px 104px",
-  },
-  "@keyframes shimmer": {
-    "0%": {
-      backgroundPosition: "-468px 0",
-    },
-    "100%": {
-      backgroundPosition: "468px 0",
-    },
   },
 });
 

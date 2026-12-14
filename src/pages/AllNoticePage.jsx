@@ -2,8 +2,7 @@
 import React, { Component, Fragment } from "react";
 import { connect } from "react-redux";
 import { bindActionCreators } from "redux";
-import { injectIntl } from "react-intl";
-import { withTheme, withStyles } from "@mui/styles";
+import { withTheme, withStyles } from "../utils/styles";
 import {
   withModulesManager,
   withHistory,
@@ -11,6 +10,7 @@ import {
   historyPush,
   PublishedComponent,
   coreAlert,
+  injectIntl,
 } from "@openimis/fe-core";
 import { fetchNotices, toggleNoticeStatus, fetchNoticeAttachments } from "../actions";
 import { RIGHT_NOTICE_ADD } from "../constants";
@@ -359,7 +359,7 @@ class AllNotices extends Component {
             onClose={() => this.toggleCarousel(selectedNotice)}
             fullWidth
             maxWidth="md"
-            PaperProps={{ style: { minHeight: "500px" } }}
+            slotProps={{ paper: { style: { minHeight: "500px" } } }}
           >
             <DialogTitle className={classes.dialogTitle}>
               {formatMessageWithValues(intl, "notice", "attachmentPreviewTitle", {

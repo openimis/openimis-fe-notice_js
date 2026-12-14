@@ -1,9 +1,8 @@
 import React, { Component } from "react";
 import { connect } from "react-redux";
-import { injectIntl } from 'react-intl';
-import { withTheme, withStyles } from "@mui/styles";
+import { withTheme, withStyles } from "../utils/styles";
 import AddIcon from "@mui/icons-material/Add";
-import { historyPush, withModulesManager, withHistory, formatMessage } from "@openimis/fe-core";
+import { historyPush, withModulesManager, withHistory, formatMessage, injectIntl } from "@openimis/fe-core";
 import NoticeSearcher from "../components/NoticeSearcher";
 import { Fab, Tooltip } from "@mui/material";
 import { RIGHT_NOTICE_ADD } from "../constants";

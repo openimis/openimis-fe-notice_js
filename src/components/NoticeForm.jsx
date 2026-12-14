@@ -1,7 +1,6 @@
 import React, { Component, Fragment } from "react";
-import { injectIntl } from 'react-intl';
 import { connect } from "react-redux";
-import { withTheme, withStyles } from "@mui/styles";
+import { withTheme, withStyles } from "../utils/styles";
 import { styled } from "@mui/material/styles";
 import { bindActionCreators } from "redux";
 import { Badge } from "@mui/material";
@@ -11,7 +10,8 @@ import CachedIcon from "@mui/icons-material/Cached";
 import {
     formatMessageWithValues, withModulesManager, historyPush, journalize,
     Form, ProgressOrError, formatMessage, coreAlert, coreConfirm, withHistory,
-    Helmet
+    Helmet,
+    injectIntl,
 } from "@openimis/fe-core";
 import NoticeMasterPanel from "../components/NoticeMasterPanel";
 import NoticeAttachmentsDialog from "../components/NoticeAttachmentsDialog";

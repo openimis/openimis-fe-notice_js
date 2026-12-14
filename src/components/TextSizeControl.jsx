@@ -1,6 +1,6 @@
 // src/components/TextSizeControl.js
 import React, { Component } from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 import { Slider, Typography } from "@mui/material";
 
 const styles = (theme) => ({

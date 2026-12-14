@@ -1,10 +1,10 @@
 import React, { Component, Fragment } from "react";
 import { bindActionCreators } from "redux";
 import { connect } from "react-redux";
-import { injectIntl } from 'react-intl';
 import {
   withModulesManager, formatMessage, formatMessageWithValues, historyPush,
-  withHistory, Searcher, PublishedComponent, coreConfirm, formatDateFromISO
+  withHistory, Searcher, PublishedComponent, coreConfirm, formatDateFromISO,
+  injectIntl,
 } from "@openimis/fe-core";
 import { fetchNotices, toggleNoticeStatus, deleteNotice } from "../actions";
 import NoticeFilter from "./NoticeFilter";

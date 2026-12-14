@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 import { IconButton } from "@mui/material";
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";

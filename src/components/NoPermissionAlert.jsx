@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 import { injectIntl, formatMessageWithValues } from "@openimis/fe-core";
 import { Typography, Box } from "@mui/material";
 import WarningIcon from "@mui/icons-material/Warning";

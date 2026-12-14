@@ -1,7 +1,7 @@
 import React from "react";
 import { connect } from "react-redux";
 import { bindActionCreators } from "redux";
-import { withTheme, withStyles } from "@mui/styles";
+import { withTheme, withStyles } from "../utils/styles";
 import { styled } from "@mui/material/styles";
 import { Grid, FormControlLabel, Switch } from "@mui/material";
 import {

@@ -1,6 +1,6 @@
 // src/components/AccessibilityControls.js
 import React, { Component } from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 import { Box, IconButton, Tooltip, Divider } from "@mui/material";
 import TextSizeControl from "./TextSizeControl";
 
@@ -72,7 +72,7 @@ class AccessibilityControls extends Component {
 
         <Box className={classes.controlGroup}>
           <Tooltip title="Line Height">
-            <Box display="flex" alignItems="center" gap={0.5}>
+            <Box sx={{ display: "flex", alignItems: "center", gap: 0.5 }}>
               <FormatLineSpacingIcon fontSize="small" />
               <Slider
                 value={lineHeight}

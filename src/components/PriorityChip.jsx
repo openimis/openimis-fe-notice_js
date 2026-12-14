@@ -1,7 +1,7 @@
 // PriorityChip.js
 import React from "react";
 import { Chip } from "@mui/material";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 
 const styles = (theme) => ({
   priorityChip: {

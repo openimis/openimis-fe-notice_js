@@ -1,6 +1,6 @@
 // src/components/NoticeCardContent.js
 import React, { Component } from "react";
-import { withStyles } from "@mui/styles";
+import { withStyles } from "../utils/styles";
 import {
   Card,
   CardContent,
@@ -111,7 +111,7 @@ class NoticeCardContent extends Component {
           )}
           <Box className={classes.metadata}>
             {notice.healthFacility ? (
-              <Box display="flex" alignItems="center">
+              <Box sx={{ display: "flex", alignItems: "center" }}>
                 <LocalHospitalIcon fontSize="small" style={{ marginRight: 8, color: contrastColor }} />
                 <Typography 
                   variant={sizes.metadata.variant} 
@@ -126,7 +126,7 @@ class NoticeCardContent extends Component {
                 </Typography>
               </Box>
             ) : (
-              <Box display="flex" alignItems="center">
+              <Box sx={{ display: "flex", alignItems: "center" }}>
                 <LocalHospitalIcon fontSize="small" style={{ marginRight: 8, color: contrastColor }} />
                 <Typography 
                   variant={sizes.metadata.variant} 
@@ -141,7 +141,7 @@ class NoticeCardContent extends Component {
                 </Typography>
               </Box>
             )}
-            <Box display="flex" alignItems="center">
+            <Box sx={{ display: "flex", alignItems: "center" }}>
               <PriorityHighIcon fontSize="small" style={{ marginRight: 8, color: contrastColor }} />
               <PriorityChip priority={notice.priority} />
             </Box>

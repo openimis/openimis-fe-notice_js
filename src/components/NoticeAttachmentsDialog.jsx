@@ -2,7 +2,6 @@ import React, { Component } from "react";
 import _ from "lodash";
 import { bindActionCreators } from "redux";
 import { connect } from "react-redux";
-import { injectIntl } from "react-intl";
 import {
   Dialog,
   DialogTitle,
@@ -13,7 +12,7 @@ import {
   Link,
   IconButton,
 } from "@mui/material";
-import { withTheme, withStyles } from "@mui/styles";
+import { withTheme, withStyles } from "../utils/styles";
 import SaveIcon from "@mui/icons-material/Save";
 import DeleteIcon from "@mui/icons-material/Delete";
 import FileIcon from "@mui/icons-material/Add";
@@ -32,6 +31,7 @@ import {
   formatMessageWithValues,
   coreConfirm,
   coreAlert,
+  injectIntl,
 } from "@openimis/fe-core";
 import {
   fetchNoticeAttachments,
@@ -457,7 +457,7 @@ class NoticeAttachmentsDialog extends Component {
       <Dialog
         open={open}
         fullWidth={true}
-        PaperProps={{ style: { width: "800px", maxWidth: "none" } }}
+        slotProps={{ paper: { style: { width: "800px", maxWidth: "none" } } }}
       >
         <DialogTitle className={classes.dialogTitle}>
           <FormattedMessage module="notice" id="attachments.title" values={{ title: notice.title }} />
